@@ -1,0 +1,20 @@
+# Documentos e configurações locais (privados)
+/DESIGN.md
+/.claude/
+/.agents/
+/skills-lock.json
+
+# Whisper: ambiente Python e modelos baixados
+/whisper/.venv/
+/whisper/modelos/
+/whisper/__pycache__/
+
+# Arquivos soltos na raiz: fotos de cupom, planilhas, backups
+/*.jpg
+/*.jpeg
+/*.png
+/*.xlsx
+/*.sql
+/*.sql.gz
+
+# app/.env, vendor, node_modules, build e storage ficam em app/.gitignore
