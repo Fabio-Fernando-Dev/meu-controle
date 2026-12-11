@@ -1,5 +1,7 @@
 # Meu Controle
 
+[![tests](https://github.com/Fabio-Fernando-Dev/meu-controle/actions/workflows/tests.yml/badge.svg)](https://github.com/Fabio-Fernando-Dev/meu-controle/actions/workflows/tests.yml)
+
 Sistema local de controle de gastos de uma casa com duas pessoas: compras da casa (divididas) e gastos pessoais (privados), num só lugar. Feito para rodar num computador de casa e ser acessado pela rede local, inclusive pelo celular.
 
 Laravel 13 + Vue 3 + Inertia + TypeScript + Tailwind, MySQL 8.
