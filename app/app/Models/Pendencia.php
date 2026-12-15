@@ -20,22 +20,29 @@ class Pendencia extends Model
         ];
     }
 
+    /** @return BelongsTo<User, $this> */
     public function resolvidaPor(): BelongsTo
     {
         return $this->belongsTo(User::class, 'resolvida_por_id');
     }
 
+    /** @return BelongsTo<User, $this> */
     public function dono(): BelongsTo
     {
         return $this->belongsTo(User::class, 'dono_id');
     }
 
-    /** Pendências compartilhadas e as do próprio usuário. */
+    /**
+     * Pendências compartilhadas e as do próprio usuário.
+     *
+     * @param  Builder<Pendencia>  $query
+     */
     public function scopeVisivelPara(Builder $query, User $user): void
     {
         $query->where(fn (Builder $q) => $q->whereNull('dono_id')->orWhere('dono_id', $user->id));
     }
 
+    /** @param  Builder<Pendencia>  $query */
     public function scopeAbertas(Builder $query): void
     {
         $query->whereNull('resolvida_em');

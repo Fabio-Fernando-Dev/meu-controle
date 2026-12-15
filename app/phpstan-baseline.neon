@@ -1,0 +1,847 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Cannot call method format\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Console/Commands/ImportarPlanilhas.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\ItemCompra\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Console/Commands/ImportarPlanilhas.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\ItemCompra\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Console/Commands/ImportarPlanilhas.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<int, mixed\>\>\:\:all\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Console/Commands/ImportarPlanilhas.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<int, mixed\>\>\:\:values\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Console/Commands/ImportarPlanilhas.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\AnaliseController\:\:saldo\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/AnaliseController.php
+
+		-
+			message: '#^Call to an undefined method App\\Models\\Pendencia\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Pendencia\>\:\:resolver\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Cannot call method toDateString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\CompraController\:\:cadastros\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\CompraController\:\:inicialDaPendencia\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''data'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''data'' on string\|null in isset\(\) does not exist\.$#'
+			identifier: isset.offset
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''divisao'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''divisao'' on string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 2
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''local'' on string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 2
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''pagou'' on string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''parcelas'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''pessoal'' on string\|null in isset\(\) does not exist\.$#'
+			identifier: isset.offset
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''produto'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 3
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''quant'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''tipo'' on string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Offset ''total'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 2
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Parcela\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Parameter \#1 \$p of method App\\Http\\Controllers\\CompraController\:\:pendenciaAberta\(\) expects App\\Models\\Pendencia, App\\Models\\Pendencia\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Pendencia\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Result of && is always false\.$#'
+			identifier: booleanAnd.alwaysFalse
+			count: 2
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Parcela\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between ''linha_incompleta'' and ''parcelado_sem_compra'' will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between null and ''Repartido'' will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Ternary operator condition is always false\.$#'
+			identifier: ternary.alwaysFalse
+			count: 2
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>nome" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 3
+			path: app/Http/Controllers/CompraController.php
+
+		-
+			message: '#^Parameter \#2 \$produto of method App\\Services\\ListaComprasService\:\:adicionar\(\) expects App\\Models\\Produto, App\\Models\\Produto\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Produto\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/ListaComprasController.php
+
+		-
+			message: '#^Parameter \#2 \$produtoIds of method App\\Services\\ListaComprasService\:\:adicionarSugestoes\(\) expects list\<int\>, array\<int\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/ListaComprasController.php
+
+		-
+			message: '#^Call to an undefined method App\\Models\\Produto\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Produto\>\:\:update\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Cannot call method toIso8601String\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Offset ''alternativa'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Offset ''data'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Offset ''divisao'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Offset ''local'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Offset ''pagou'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Offset ''produto_id'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Offset ''produto_id'' on string\|null on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Offset ''total'' does not exist on string\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Pendencia\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Pendencia\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Http/Controllers/PendenciaController.php
+
+		-
+			message: '#^Cannot call method toDateString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Http/Controllers/ReembolsoController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\ReembolsoController\:\:garantirPermissao\(\) has parameter \$dados with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/ReembolsoController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Reembolso\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/ReembolsoController.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Reembolso\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Http/Controllers/ReembolsoController.php
+
+		-
+			message: '#^Cannot call method toDateString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Http/Controllers/TransferenciaController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Transferencia\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/TransferenciaController.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Transferencia\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Http/Controllers/TransferenciaController.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\CompraRequest\:\:after\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/CompraRequest.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\CompraRequest\:\:rules\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/CompraRequest.php
+
+		-
+			message: '#^Unable to resolve the template type TKey in call to function collect$#'
+			identifier: argument.templateType
+			count: 2
+			path: app/Http/Requests/CompraRequest.php
+
+		-
+			message: '#^Unable to resolve the template type TValue in call to function collect$#'
+			identifier: argument.templateType
+			count: 2
+			path: app/Http/Requests/CompraRequest.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\ReembolsoRequest\:\:rules\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/ReembolsoRequest.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\TransferenciaRequest\:\:rules\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/TransferenciaRequest.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:chaveDuplicado\(\) has parameter \$l with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:criarAssinatura\(\) has parameter \$linhas with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:criarAssinatura\(\) has parameter \$r with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:criarCompraCartao\(\) has parameter \$linhas with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:criarProduto\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:criarReembolso\(\) has parameter \$l with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:criarTransferencia\(\) has parameter \$l with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:divisaoCongelada\(\) has parameter \$l with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:divisaoCongelada\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:mensagemConflito\(\) has parameter \$existente with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:parecidos\(\) has parameter \$casa with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:parecidos\(\) has parameter \$pessoal with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:pendencia\(\) has parameter \$dados with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:registrarIncompleta\(\) has parameter \$l with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:resumo\(\) has parameter \$l with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:resumo\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:validarLinhaCasa\(\) has parameter \$l with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Method App\\Importacao\\ImportadorPlanilhas\:\:validarLinhaPessoal\(\) has parameter \$l with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Parameter \#1 \.\.\.\$arg1 of function min expects non\-empty\-array, list given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Importacao/ImportadorPlanilhas.php
+
+		-
+			message: '#^Offset ''casa'' on string\|null in isset\(\) does not exist\.$#'
+			identifier: isset.offset
+			count: 1
+			path: app/Models/Pendencia.php
+
+		-
+			message: '#^Cannot call method betweenIncluded\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Cannot call method toDateString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 3
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:compromissos\(\) should return array\{meses\: list\<array\{mes\: string, valor\: float\}\>, compras\: list\<array\{id\: int, data\: string, local\: string, descricao\: string, parcelas\: int, pagas\: int, valor_parcela\: float, falta\: float, \.\.\.\}\>\} but returns array\{meses\: array\<int, array\{mes\: string, valor\: float\}\>, compras\: array\<int, array\{id\: int, data\: mixed, local\: string, descricao\: string, parcelas\: int, pagas\: int, valor_parcela\: float, falta\: float, \.\.\.\}\>\}\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:datas\(\) should return list\<array\{string, float\}\> but returns array\<int, array\{mixed, float\}\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:gastos\(\) has parameter \$linhas with generic class Illuminate\\Support\\Collection but does not specify its types\: TKey, TValue$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:gastos\(\) should return array\{meses\: list\<array\{mes\: string, casa\: float, pessoal\: float\}\>, categorias\: list\<array\{nome\: string, valor\: float\}\>, locais\: list\<array\{nome\: string, valor\: float\}\>, divisoes\: list\<array\{nome\: string, valor\: float\}\>, produtos\: list\<array\{nome\: string, unidade\: string, valor\: float, percentual\: float, quantidade\: float, compras\: int\}\>\} but returns array\{meses\: list\<array\{mes\: non\-falsy\-string, casa\: float, pessoal\: float\}\>, categorias\: array, locais\: array, divisoes\: array, produtos\: array\}\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:linhas\(\) has parameter \$compraIds with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:precos\(\) should return array\{pontos\: list\<array\{data\: string, preco\: float, local\: string, quantidade\: float\}\>, mercados\: list\<array\{local\: string, medio\: float, ultimo\: float, data_ultimo\: string, compras\: int\}\>\} but returns array\{pontos\: array\<int, array\{data\: string, preco\: float, local\: mixed, quantidade\: float\}\>, mercados\: array\<int, array\{local\: string, medio\: float, ultimo\: float, data_ultimo\: string, compras\: int\}\>\}\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:produtosComPreco\(\) should return list\<array\{id\: int, nome\: string, unidade\: string, aliases\: list\<string\>, usos\: int\}\> but returns array\<int, array\{id\: int, nome\: string, unidade\: string, aliases\: array\<mixed\>, usos\: int\}\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:produtosQueMaisPesam\(\) has parameter \$linhas with generic class Illuminate\\Support\\Collection but does not specify its types\: TKey, TValue$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:produtosQueMaisPesam\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:ranking\(\) has parameter \$linhas with generic class Illuminate\\Support\\Collection but does not specify its types\: TKey, TValue$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Method App\\Services\\AnaliseService\:\:ranking\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Parcela\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Support\\Collection\<\(int\|string\),Illuminate\\Support\\Collection\<int, array\<string, bool\|float\|int\|string\|null\>\>\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Support\\Collection\<\(int\|string\),array\<string, mixed\>\>\:\:sortBy\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Parcela\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<\(int\|string\),Illuminate\\Support\\Collection\<int, array\<string, bool\|float\|int\|string\|null\>\>\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<\(int\|string\),array\<string, mixed\>\>\:\:values\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<int, mixed\>\>\:\:all\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<int, mixed\>\>\:\:values\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<string, mixed\>\>\:\:all\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Unable to resolve the template type TGroupKey in call to method Illuminate\\Support\\Collection\<\(int\|string\),mixed\>\:\:groupBy\(\)$#'
+			identifier: argument.templateType
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>nome" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Services/AnaliseService.php
+
+		-
+			message: '#^Cannot call method toDateString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Services/CompraApresentador.php
+
+		-
+			message: '#^Method App\\Services\\CompraApresentador\:\:historico\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/CompraApresentador.php
+
+		-
+			message: '#^Method App\\Services\\CompraApresentador\:\:resumo\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/CompraApresentador.php
+
+		-
+			message: '#^Parameter \#1 \$r of closure expects array\|null, string\|null given\.$#'
+			identifier: argument.type
+			count: 2
+			path: app/Services/CompraApresentador.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Services/CompraApresentador.php
+
+		-
+			message: '#^Cannot call method toDateString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Services/CompraService.php
+
+		-
+			message: '#^Method App\\Services\\CompraService\:\:local\(\) has parameter \$dados with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/CompraService.php
+
+		-
+			message: '#^Method App\\Services\\CompraService\:\:novoProduto\(\) has parameter \$novo with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/CompraService.php
+
+		-
+			message: '#^Method App\\Services\\CompraService\:\:ratear\(\) has parameter \$itens with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/CompraService.php
+
+		-
+			message: '#^Method App\\Services\\CompraService\:\:retrato\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/CompraService.php
+
+		-
+			message: '#^Method App\\Services\\HistoricoService\:\:registrar\(\) has parameter \$antes with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/HistoricoService.php
+
+		-
+			message: '#^Method App\\Services\\HistoricoService\:\:registrar\(\) has parameter \$depois with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/HistoricoService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\ItemCompra\:\:\$compra_data\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\ItemCompra\:\:\$local_nome\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\ItemCompra\:\:\$pago_por_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Method App\\Services\\ListaComprasService\:\:itensPara\(\) should return list\<array\<string, mixed\>\> but returns array\<int, array\{id\: int, produto_id\: int, produto\: string, categoria\: string, unidade\: string, quantidade\: float\|null, casa\: bool, ultimo\: array\{data\: string, local\: mixed, quantidade\: float, preco_unitario\: float\}\|null, \.\.\.\}\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Method App\\Services\\ListaComprasService\:\:sugestoes\(\) should return list\<array\{produto_id\: int, produto\: string, unidade\: string, quantidade\: float, casa\: bool, proxima\: string, dias_para_proxima\: int\}\> but returns array\<int, array\{produto_id\: int, produto\: string, unidade\: string, quantidade\: float, casa\: bool, proxima\: string\|null, dias_para_proxima\: int\}\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\ItemListaCompras\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Support\\Collection\<int,array\<string, array\<string, mixed\>\|bool\|float\|int\|string\|null\>\>\:\:sortBy\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\ItemListaCompras\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<string, array\<string, mixed\>\|bool\|float\|int\|string\|null\>\>\:\:all\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<string, array\<string, mixed\>\|bool\|float\|int\|string\|null\>\>\:\:values\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>nome" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Services/ListaComprasService.php
+
+		-
+			message: '#^Method App\\Services\\RitmoConsumo\:\:calcular\(\) should return list\<array\{produto_id\: int, nome\: string, unidade\: string, intervalo_dias\: float\|null, por_mes\: float\|null, ultima\: string, proxima\: string\|null, dias_para_proxima\: int\|null, \.\.\.\}\> but returns array\<int, array\{produto_id\: int, nome\: string, unidade\: string, intervalo_dias\: float\|null, por_mes\: float\|null, ultima\: string, proxima\: string\|null, dias_para_proxima\: int\|null, \.\.\.\}\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/RitmoConsumo.php
+
+		-
+			message: '#^Cannot call method format\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Cannot call method max\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Cannot call method toDateString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Method App\\Services\\SaldoService\:\:historico\(\) should return array\{pontos\: list\<array\{mes\: string, saldo\: float, transferido\: float\}\>, transferencias\: list\<array\{data\: string, de\: string, para\: string, valor\: float\}\>\} but returns array\{pontos\: list\<array\{mes\: non\-falsy\-string, saldo\: float, transferido\: float\}\>, transferencias\: array\<int, array\{data\: mixed, de\: string, para\: string, valor\: float\}\>\}\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Method App\\Services\\SaldoService\:\:parte\(\) has parameter \$congelada with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Method App\\Services\\SaldoService\:\:vencimentos\(\) should return list\<array\{Carbon\\CarbonInterface, float\}\> but returns array\<int, array\{mixed, float\}\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Method App\\Services\\SaldoService\:\:vencimentos\(\) should return list\<array\{Carbon\\CarbonInterface, float\}\> but returns array\{array\{string, 1\.0\}\}\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Parcela\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Transferencia\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Parameter \#1 \$congelada of method App\\Services\\SaldoService\:\:parte\(\) expects array\|null, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Parameter \#1 \$data of closure expects Carbon\\CarbonInterface, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Parcela\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Transferencia\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<int, mixed\>\>\:\:all\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Support\\Collection\<int,array\<string, mixed\>\>\:\:all\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Services/SaldoService.php
+
+		-
+			message: '#^Unable to resolve the template type TGroupKey in call to method Illuminate\\Support\\Collection\<int,App\\Models\\Transferencia\>\:\:groupBy\(\)$#'
+			identifier: argument.templateType
+			count: 1
+			path: app/Services/SaldoService.php

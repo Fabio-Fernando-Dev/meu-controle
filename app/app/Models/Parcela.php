@@ -19,6 +19,7 @@ class Parcela extends Model
         ];
     }
 
+    /** @return BelongsTo<Compra, $this> */
     public function compra(): BelongsTo
     {
         return $this->belongsTo(Compra::class);

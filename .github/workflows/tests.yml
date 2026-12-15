@@ -46,6 +46,12 @@ jobs:
           cp .env.example .env
           php artisan key:generate
 
+      - name: Pint (estilo)
+        run: vendor/bin/pint --test
+
+      - name: PHPStan (erros antigos em phpstan-baseline.neon)
+        run: vendor/bin/phpstan analyse --no-progress --memory-limit=1G
+
       - name: Build frontend
         run: |
           npm ci

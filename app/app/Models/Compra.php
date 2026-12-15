@@ -23,36 +23,43 @@ class Compra extends Model
         ];
     }
 
+    /** @return BelongsTo<Local, $this> */
     public function local(): BelongsTo
     {
         return $this->belongsTo(Local::class);
     }
 
+    /** @return BelongsTo<User, $this> */
     public function pagoPor(): BelongsTo
     {
         return $this->belongsTo(User::class, 'pago_por_id');
     }
 
+    /** @return BelongsTo<User, $this> */
     public function donoPadrao(): BelongsTo
     {
         return $this->belongsTo(User::class, 'dono_padrao_id');
     }
 
+    /** @return BelongsTo<User, $this> */
     public function criadoPor(): BelongsTo
     {
         return $this->belongsTo(User::class, 'criado_por_id');
     }
 
+    /** @return HasMany<ItemCompra, $this> */
     public function itens(): HasMany
     {
         return $this->hasMany(ItemCompra::class);
     }
 
+    /** @return HasMany<Parcela, $this> */
     public function parcelas(): HasMany
     {
         return $this->hasMany(Parcela::class)->orderBy('numero');
     }
 
+    /** @return MorphMany<HistoricoAlteracao, $this> */
     public function historico(): MorphMany
     {
         return $this->morphMany(HistoricoAlteracao::class, 'auditavel')->latest('id');
@@ -61,6 +68,8 @@ class Compra extends Model
     /**
      * Compras que a pessoa pode ver: as que ela pagou e as que têm algum item da casa
      * (ver DESIGN.md, 2. Usuários e permissões).
+     *
+     * @param  Builder<Compra>  $query
      */
     public function scopeVisivelPara(Builder $query, User $user): void
     {
@@ -69,7 +78,11 @@ class Compra extends Model
             ->orWhereHas('itens', fn (Builder $i) => ItemCompra::scopeDaCasa($i)));
     }
 
-    /** Itens que a pessoa pode ver nesta compra (quem não pagou só vê os da casa). */
+    /**
+     * Itens que a pessoa pode ver nesta compra (quem não pagou só vê os da casa).
+     *
+     * @return \Illuminate\Database\Eloquent\Collection<int, ItemCompra>
+     */
     public function itensVisiveisPara(User $user): Collection
     {
         return $this->itens->filter(fn (ItemCompra $i) => $this->pago_por_id === $user->id || $i->ehDaCasa($this->pago_por_id))->values();

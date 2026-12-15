@@ -23,13 +23,23 @@ class ItemListaCompras extends Model
         ];
     }
 
-    /** Lista da casa + itens pessoais da pessoa. */
+    /**
+     * Lista da casa + itens pessoais da pessoa.
+     *
+     * @param  Builder<ItemListaCompras>  $query
+     * @return Builder<ItemListaCompras>
+     */
     public static function scopeVisivelPara(Builder $query, User $user): Builder
     {
         return $query->where(fn (Builder $q) => $q->whereNull('user_id')->orWhere('user_id', $user->id));
     }
 
-    /** Uma lista só: a da casa (`$dono` nulo) ou a pessoal de `$dono`. */
+    /**
+     * Uma lista só: a da casa (`$dono` nulo) ou a pessoal de `$dono`.
+     *
+     * @param  Builder<ItemListaCompras>  $query
+     * @return Builder<ItemListaCompras>
+     */
     public static function scopeDaLista(Builder $query, ?int $dono): Builder
     {
         return $dono === null ? $query->whereNull('user_id') : $query->where('user_id', $dono);
@@ -45,11 +55,13 @@ class ItemListaCompras extends Model
         return $this->user_id === null || $this->user_id === $user->id;
     }
 
+    /** @return BelongsTo<Produto, $this> */
     public function produto(): BelongsTo
     {
         return $this->belongsTo(Produto::class);
     }
 
+    /** @return BelongsTo<User, $this> */
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);

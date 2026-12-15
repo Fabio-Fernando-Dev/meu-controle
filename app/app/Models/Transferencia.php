@@ -19,11 +19,13 @@ class Transferencia extends Model
         ];
     }
 
+    /** @return BelongsTo<User, $this> */
     public function de(): BelongsTo
     {
         return $this->belongsTo(User::class, 'de_id');
     }
 
+    /** @return BelongsTo<User, $this> */
     public function para(): BelongsTo
     {
         return $this->belongsTo(User::class, 'para_id');

@@ -11,6 +11,7 @@ class Local extends Model
 
     protected $guarded = ['id'];
 
+    /** @return HasMany<Compra, $this> */
     public function compras(): HasMany
     {
         return $this->hasMany(Compra::class);

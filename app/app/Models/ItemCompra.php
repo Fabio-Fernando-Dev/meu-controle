@@ -57,7 +57,12 @@ class ItemCompra extends Model
         return $this->dono_id === null || $this->divisao_congelada !== null || $this->dono_id !== $pagadorId;
     }
 
-    /** Mesmo critério de ehDaCasa() em SQL (precisa da tabela compras na consulta externa). */
+    /**
+     * Mesmo critério de ehDaCasa() em SQL (precisa da tabela compras na consulta externa).
+     *
+     * @param  Builder<ItemCompra>  $query
+     * @return Builder<ItemCompra>
+     */
     public static function scopeDaCasa(Builder $query): Builder
     {
         return $query->where(fn (Builder $q) => $q
@@ -66,7 +71,11 @@ class ItemCompra extends Model
             ->orWhereColumn('itens_compra.dono_id', '<>', 'compras.pago_por_id'));
     }
 
-    /** Itens de compras confirmadas que a pessoa vê (já com a tabela compras na consulta). */
+    /**
+     * Itens de compras confirmadas que a pessoa vê (já com a tabela compras na consulta).
+     *
+     * @return Builder<ItemCompra>
+     */
     public static function visiveisPara(User $user): Builder
     {
         return self::query()
@@ -89,16 +98,19 @@ class ItemCompra extends Model
         return $this->dono_id === $pessoaId ? $this->valorEfetivo() : 0.0;
     }
 
+    /** @return BelongsTo<Compra, $this> */
     public function compra(): BelongsTo
     {
         return $this->belongsTo(Compra::class);
     }
 
+    /** @return BelongsTo<Produto, $this> */
     public function produto(): BelongsTo
     {
         return $this->belongsTo(Produto::class);
     }
 
+    /** @return BelongsTo<User, $this> */
     public function dono(): BelongsTo
     {
         return $this->belongsTo(User::class, 'dono_id');

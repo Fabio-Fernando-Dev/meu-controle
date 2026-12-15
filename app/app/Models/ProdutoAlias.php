@@ -11,6 +11,7 @@ class ProdutoAlias extends Model
 
     protected $guarded = ['id'];
 
+    /** @return BelongsTo<Produto, $this> */
     public function produto(): BelongsTo
     {
         return $this->belongsTo(Produto::class);

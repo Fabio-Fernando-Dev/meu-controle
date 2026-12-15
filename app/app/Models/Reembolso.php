@@ -19,11 +19,13 @@ class Reembolso extends Model
         ];
     }
 
+    /** @return BelongsTo<User, $this> */
     public function recebidoPor(): BelongsTo
     {
         return $this->belongsTo(User::class, 'recebido_por_id');
     }
 
+    /** @return BelongsTo<User, $this> */
     public function dono(): BelongsTo
     {
         return $this->belongsTo(User::class, 'dono_id');
